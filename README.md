@@ -1,3 +1,6 @@
+## License
+MIT License © 2026 Shruthi Somani
+
 ⭐ LifeLyne-Matrimony
 
 A modern, inclusive matchmaking platform designed for **Brides, Grooms, and LGBTQ users**, built with a strong focus on **identity verification, smooth user experience, and elegant UI design.**
