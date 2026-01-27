@@ -1,4 +1,3 @@
-
 ![License: MIT](https://img.shields.io/badge/License-MIT-green)
 MIT License © 2026 Shruthi Somani
 
